@@ -1,7 +1,7 @@
 # Changes vs. `hw4-starter-agent`
 
 This document summarizes every file touched against the original starter,
-organized by HW4 part. See `REPORT.md` for the design narrative.
+organized by HW4 part. See `REPORT.pdf` for the design narrative.
 
 The HW4 spec calls out three "recommended extension points" for the three
 parts. **Every one of them is now visibly modified**, and the work is
