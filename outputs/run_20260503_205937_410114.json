@@ -1,0 +1,91 @@
+{
+  "question": "What qualifies as a reason for an extension?",
+  "final_answer": "What qualifies as a reason for an extension?\n\nExtensions must be requested **before** the original deadline.\n\n## Qualifying Circumstances\n- Medical emergency (documentation may be required)\n- Family emergency\n- Documented technical failure on the university side (e.g., Canvas outage)\n- Accessibility accommodations through JHU Student Disability Services\n\n## How to Request an Extension\n1. Email your instructor at least **24 hours before** the deadline.\n2. Use the subject line: `[EXTENSION REQUEST] <Course> <Assignment Name>`.\n3. Briefly describe the reason and attach documentation if available.\n4. State the proposed new deadline.\n\n## Approval\n- Extensions are granted at the instructor's discretion.\n- You will receive a confirmation email with the approved new deadline.\n- Extensions are typically granted for **48–72 hours** beyond the original deadline.\n- Extensions do not carry over; each request is considered individually.\n\n## Academic Accommodations\nStudents registered with JHU Student Disability Services (SDS) should contact the instructor at the start of the semester to discuss accommodations.",
+  "citations": [
+    "policy_extensions.md",
+    "policy_academic_integrity.md",
+    "policy_late_work.md"
+  ],
+  "reasoning_trace": {
+    "plan": [
+      "identify documented technical failure on university side",
+      "compose a concise cited answer"
+    ],
+    "assumptions": [
+      "reason for extension"
+    ],
+    "tool_calls": [
+      {
+        "tool": "retrieve[chroma]",
+        "args": {
+          "query": "What qualifies as a reason for an extension?"
+        },
+        "result_summary": "retrieved 3 doc(s): ['policy_extensions.md', 'policy_late_work.md', 'policy_academic_integrity.md']"
+      },
+      {
+        "tool": "planner_llm",
+        "args": {
+          "question": "What qualifies as a reason for an extension?",
+          "min_steps": 3,
+          "max_steps": 6
+        },
+        "result_summary": "produced 2 step(s); needs_clarification=False"
+      },
+      {
+        "tool": "step_retrieve",
+        "args": {
+          "step_index": 1,
+          "sub_query": "identify documented technical failure university side"
+        },
+        "result_summary": "retrieved 2 doc(s): ['policy_extensions.md', 'policy_academic_integrity.md']"
+      },
+      {
+        "tool": "step_retrieve",
+        "args": {
+          "step_index": 2,
+          "sub_query": "documented technical failure"
+        },
+        "result_summary": "retrieved 2 doc(s): ['policy_extensions.md', 'policy_academic_integrity.md']"
+      }
+    ],
+    "decision": "State that extensions are granted for documented technical failures and state the proposed new deadline.",
+    "execution_trace": [
+      {
+        "step_index": 1,
+        "goal": "identify documented technical failure on university side",
+        "sub_query": "identify documented technical failure university side",
+        "retrieved_ids": [
+          "policy_extensions.md",
+          "policy_academic_integrity.md"
+        ],
+        "observation": "No relevant evidence found."
+      },
+      {
+        "step_index": 2,
+        "goal": "compose a concise cited answer",
+        "sub_query": "documented technical failure",
+        "retrieved_ids": [
+          "policy_extensions.md",
+          "policy_academic_integrity.md"
+        ],
+        "observation": "Here are the relevant snippets summarized in one sentence each:"
+      }
+    ]
+  },
+  "eval_report": {
+    "groundedness_score": 1.0,
+    "citation_coverage": 0.5,
+    "citation_validity": 1.0,
+    "tool_use_score": 1.0,
+    "plan_execution_fidelity": 1.0,
+    "answer_content_score": 1.0,
+    "verdict": "pass",
+    "notes": "ok"
+  },
+  "run_meta": {
+    "model": "llama3.2:1b",
+    "latency_ms": 4474,
+    "tokens_estimate": null,
+    "retriever_backend": "chroma"
+  }
+}

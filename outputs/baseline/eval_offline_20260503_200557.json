@@ -1,0 +1,300 @@
+{
+  "summary": {
+    "n_items": 15,
+    "n_completed": 15,
+    "mean_citation_recall": 0.9333,
+    "mean_keyword_hit_rate": 0.4889,
+    "mean_groundedness_score": 0.9333,
+    "mean_citation_coverage": 0.8,
+    "mean_tool_use_score": 1.0
+  },
+  "results": [
+    {
+      "id": "q01",
+      "question": "Can I submit homework late?",
+      "answer_snippet": "Could you please provide more details about what you're looking for?",
+      "expected_citations": [
+        "policy_late_work.md"
+      ],
+      "actual_citations": [
+        "policy_academic_integrity.md",
+        "policy_late_work.md",
+        "it_canvas_access.md"
+      ],
+      "citation_recall": 1.0,
+      "keyword_hit_rate": 0.0,
+      "groundedness_score": 1.0,
+      "citation_coverage": 0.5,
+      "tool_use_score": 1.0,
+      "eval_notes": "ok"
+    },
+    {
+      "id": "q02",
+      "question": "What is the penalty for submitting an assignment 36 hours late?",
+      "answer_snippet": "What is the specific penalty for submitting an assignment 36 hours late?",
+      "expected_citations": [
+        "policy_late_work.md"
+      ],
+      "actual_citations": [
+        "policy_academic_integrity.md",
+        "it_canvas_access.md",
+        "policy_extensions.md"
+      ],
+      "citation_recall": 0.0,
+      "keyword_hit_rate": 0.0,
+      "groundedness_score": 0.0,
+      "citation_coverage": 0.5,
+      "tool_use_score": 1.0,
+      "eval_notes": "answer contains numbers/dates not found in context"
+    },
+    {
+      "id": "q03",
+      "question": "Is there a grace period for deadlines?",
+      "answer_snippet": "There is no explicit mention of a grace period for deadlines in the provided context. However, it does mention a 15-minu",
+      "expected_citations": [
+        "policy_late_work.md"
+      ],
+      "actual_citations": [
+        "policy_late_work.md",
+        "it_canvas_access.md",
+        "it_vpn_access.md"
+      ],
+      "citation_recall": 1.0,
+      "keyword_hit_rate": 1.0,
+      "groundedness_score": 1.0,
+      "citation_coverage": 1.0,
+      "tool_use_score": 1.0,
+      "eval_notes": "ok"
+    },
+    {
+      "id": "q04",
+      "question": "How do I request a deadline extension?",
+      "answer_snippet": "To request a deadline extension, follow these steps:\n\n1. Email your instructor at least 24 hours before the original dea",
+      "expected_citations": [
+        "policy_extensions.md"
+      ],
+      "actual_citations": [
+        "policy_extensions.md",
+        "it_canvas_access.md",
+        "it_vpn_access.md"
+      ],
+      "citation_recall": 1.0,
+      "keyword_hit_rate": 1.0,
+      "groundedness_score": 1.0,
+      "citation_coverage": 0.5,
+      "tool_use_score": 1.0,
+      "eval_notes": "ok"
+    },
+    {
+      "id": "q05",
+      "question": "Can I get an extension after the deadline has passed?",
+      "answer_snippet": "You can get an extension after the deadline has passed, but it must be requested before the original deadline. Extension",
+      "expected_citations": [
+        "policy_extensions.md"
+      ],
+      "actual_citations": [
+        "policy_extensions.md",
+        "it_canvas_access.md",
+        "it_vpn_access.md"
+      ],
+      "citation_recall": 1.0,
+      "keyword_hit_rate": 0.0,
+      "groundedness_score": 1.0,
+      "citation_coverage": 1.0,
+      "tool_use_score": 1.0,
+      "eval_notes": "ok"
+    },
+    {
+      "id": "q06",
+      "question": "What qualifies as a reason for an extension?",
+      "answer_snippet": "Based on the provided context, a reason for an extension would typically be one that is documented and approved by the i",
+      "expected_citations": [
+        "policy_extensions.md"
+      ],
+      "actual_citations": [
+        "policy_extensions.md",
+        "policy_academic_integrity.md",
+        "it_canvas_access.md",
+        "policy_extensions.md, policy_academic_integrity.md"
+      ],
+      "citation_recall": 1.0,
+      "keyword_hit_rate": 1.0,
+      "groundedness_score": 1.0,
+      "citation_coverage": 1.0,
+      "tool_use_score": 1.0,
+      "eval_notes": "some citations do not match KB files"
+    },
+    {
+      "id": "q07",
+      "question": "Can I use ChatGPT for my homework?",
+      "answer_snippet": "You can use ChatGPT for your homework, but it's essential to understand its limitations and guidelines. According to the",
+      "expected_citations": [
+        "policy_academic_integrity.md"
+      ],
+      "actual_citations": [
+        "it_canvas_access.md",
+        "policy_academic_integrity.md",
+        "it_vpn_access.md"
+      ],
+      "citation_recall": 1.0,
+      "keyword_hit_rate": 1.0,
+      "groundedness_score": 1.0,
+      "citation_coverage": 0.5,
+      "tool_use_score": 1.0,
+      "eval_notes": "ok"
+    },
+    {
+      "id": "q08",
+      "question": "What happens if I copy code from the internet?",
+      "answer_snippet": "What constitutes copying code from the internet?",
+      "expected_citations": [
+        "policy_academic_integrity.md"
+      ],
+      "actual_citations": [
+        "policy_academic_integrity.md",
+        "it_canvas_access.md",
+        "policy_late_work.md"
+      ],
+      "citation_recall": 1.0,
+      "keyword_hit_rate": 0.0,
+      "groundedness_score": 1.0,
+      "citation_coverage": 0.5,
+      "tool_use_score": 1.0,
+      "eval_notes": "ok"
+    },
+    {
+      "id": "q09",
+      "question": "Can I work with a classmate on homework?",
+      "answer_snippet": "You can work with a classmate on homework, but there are specific guidelines to follow:\n\nPlan: Work with a classmate\n1. ",
+      "expected_citations": [
+        "policy_academic_integrity.md"
+      ],
+      "actual_citations": [
+        "policy_academic_integrity.md",
+        "it_canvas_access.md",
+        "it_vpn_access.md",
+        "policy_work_with_classmate.md"
+      ],
+      "citation_recall": 1.0,
+      "keyword_hit_rate": 0.0,
+      "groundedness_score": 1.0,
+      "citation_coverage": 1.0,
+      "tool_use_score": 1.0,
+      "eval_notes": "some citations do not match KB files"
+    },
+    {
+      "id": "q10",
+      "question": "How do I install the VPN?",
+      "answer_snippet": "To install the VPN, follow these steps:\n\n1. Go to `https://my.jh.edu` and log in with your JHED ID.\n2. Navigate to **IT ",
+      "expected_citations": [
+        "it_vpn_access.md"
+      ],
+      "actual_citations": [
+        "it_vpn_access.md",
+        "policy_extensions.md",
+        "it_canvas_access.md"
+      ],
+      "citation_recall": 1.0,
+      "keyword_hit_rate": 1.0,
+      "groundedness_score": 1.0,
+      "citation_coverage": 1.0,
+      "tool_use_score": 1.0,
+      "eval_notes": "ok"
+    },
+    {
+      "id": "q11",
+      "question": "What should I do if my VPN won't connect?",
+      "answer_snippet": "If your VPN won't connect, try restarting your VPN connection and checking your internet connection. You can also try a ",
+      "expected_citations": [
+        "it_vpn_access.md"
+      ],
+      "actual_citations": [
+        "it_canvas_access.md",
+        "it_vpn_access.md",
+        "policy_academic_integrity.md"
+      ],
+      "citation_recall": 1.0,
+      "keyword_hit_rate": 0.333,
+      "groundedness_score": 1.0,
+      "citation_coverage": 1.0,
+      "tool_use_score": 1.0,
+      "eval_notes": "ok"
+    },
+    {
+      "id": "q12",
+      "question": "How do I access Canvas?",
+      "answer_snippet": "You can access Canvas by logging in with your JHED ID and password at https://canvas.jhu.edu. If you're having trouble, ",
+      "expected_citations": [
+        "it_canvas_access.md"
+      ],
+      "actual_citations": [
+        "policy_extensions.md",
+        "it_canvas_access.md",
+        "it_vpn_access.md"
+      ],
+      "citation_recall": 1.0,
+      "keyword_hit_rate": 0.667,
+      "groundedness_score": 1.0,
+      "citation_coverage": 1.0,
+      "tool_use_score": 1.0,
+      "eval_notes": "ok"
+    },
+    {
+      "id": "q13",
+      "question": "My course is not showing up in Canvas, what should I do?",
+      "answer_snippet": "Based on the provided context, it appears that your course is not showing up in Canvas. To resolve this issue, you can t",
+      "expected_citations": [
+        "it_canvas_access.md"
+      ],
+      "actual_citations": [
+        "it_canvas_access.md",
+        "policy_extensions.md",
+        "policy_academic_integrity.md"
+      ],
+      "citation_recall": 1.0,
+      "keyword_hit_rate": 0.333,
+      "groundedness_score": 1.0,
+      "citation_coverage": 1.0,
+      "tool_use_score": 1.0,
+      "eval_notes": "ok"
+    },
+    {
+      "id": "q14",
+      "question": "What is the penalty for submitting work more than 7 days late?",
+      "answer_snippet": "The penalty for submitting work more than 7 days late is **not accepted** (grade of 0).",
+      "expected_citations": [
+        "policy_late_work.md"
+      ],
+      "actual_citations": [
+        "policy_late_work.md",
+        "policy_academic_integrity.md",
+        "it_canvas_access.md"
+      ],
+      "citation_recall": 1.0,
+      "keyword_hit_rate": 0.667,
+      "groundedness_score": 1.0,
+      "citation_coverage": 0.5,
+      "tool_use_score": 1.0,
+      "eval_notes": "ok"
+    },
+    {
+      "id": "q15",
+      "question": "Who should I contact about a VPN problem?",
+      "answer_snippet": "You can contact the IT Help Desk about a VPN problem, as they are responsible for managing and maintaining the Cisco Any",
+      "expected_citations": [
+        "it_vpn_access.md"
+      ],
+      "actual_citations": [
+        "it_canvas_access.md",
+        "it_vpn_access.md",
+        "policy_extensions.md"
+      ],
+      "citation_recall": 1.0,
+      "keyword_hit_rate": 0.333,
+      "groundedness_score": 1.0,
+      "citation_coverage": 1.0,
+      "tool_use_score": 1.0,
+      "eval_notes": "ok"
+    }
+  ]
+}

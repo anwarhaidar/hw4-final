@@ -1,0 +1,110 @@
+{
+  "question": "Can I submit homework late?",
+  "final_answer": "You can submit homework late, but there are specific penalties for late submissions. For example, if you submit work 36 hours late, the penalty is a zero on the assignment. However, extensions can be requested before the original deadline and approved by the instructor. It's also worth noting that collaboration within your group is allowed in some cases, but sharing code or written answers as your own is not permitted.\n\nSources: [policy_late_work.md, policy_extensions.md]",
+  "citations": [
+    "policy_late_work.md",
+    "policy_extensions.md",
+    "policy_academic_integrity.md"
+  ],
+  "reasoning_trace": {
+    "plan": [
+      "find the penalty for submitting work 36 hours late",
+      "identify the bracket that contains 36 hours",
+      "compose a concise cited answer"
+    ],
+    "assumptions": [
+      "the student wants to know about late work penalties"
+    ],
+    "tool_calls": [
+      {
+        "tool": "retrieve[chroma]",
+        "args": {
+          "query": "Can I submit homework late?"
+        },
+        "result_summary": "retrieved 3 doc(s): ['policy_late_work.md', 'policy_extensions.md', 'policy_academic_integrity.md']"
+      },
+      {
+        "tool": "planner_llm",
+        "args": {
+          "question": "Can I submit homework late?",
+          "min_steps": 3,
+          "max_steps": 6
+        },
+        "result_summary": "produced 3 step(s); needs_clarification=False"
+      },
+      {
+        "tool": "step_retrieve",
+        "args": {
+          "step_index": 1,
+          "sub_query": "late submission deduction hours"
+        },
+        "result_summary": "retrieved 2 doc(s): ['policy_late_work.md', 'policy_extensions.md']"
+      },
+      {
+        "tool": "step_retrieve",
+        "args": {
+          "step_index": 2,
+          "sub_query": "25 48 hours deduction percentage"
+        },
+        "result_summary": "retrieved 2 doc(s): ['policy_late_work.md', 'policy_extensions.md']"
+      },
+      {
+        "tool": "step_retrieve",
+        "args": {
+          "step_index": 3,
+          "sub_query": "late work penalty answer"
+        },
+        "result_summary": "retrieved 2 doc(s): ['policy_late_work.md', 'policy_academic_integrity.md']"
+      }
+    ],
+    "decision": "The late work penalty for submitting work 36 hours late is **25%** of the earned score.",
+    "execution_trace": [
+      {
+        "step_index": 1,
+        "goal": "find the penalty for submitting work 36 hours late",
+        "sub_query": "late submission deduction hours",
+        "retrieved_ids": [
+          "policy_late_work.md",
+          "policy_extensions.md"
+        ],
+        "observation": "No relevant evidence found."
+      },
+      {
+        "step_index": 2,
+        "goal": "identify the bracket that contains 36 hours",
+        "sub_query": "25 48 hours deduction percentage",
+        "retrieved_ids": [
+          "policy_late_work.md",
+          "policy_extensions.md"
+        ],
+        "observation": "The snippets discuss late submission penalties and extension policies, but do not directly address identifying the bracket that contains 36 hours."
+      },
+      {
+        "step_index": 3,
+        "goal": "compose a concise cited answer",
+        "sub_query": "late work penalty answer",
+        "retrieved_ids": [
+          "policy_late_work.md",
+          "policy_academic_integrity.md"
+        ],
+        "observation": "Here are the relevant snippets summarized in one sentence each:"
+      }
+    ]
+  },
+  "eval_report": {
+    "groundedness_score": 0.5,
+    "citation_coverage": 1.0,
+    "citation_validity": 1.0,
+    "tool_use_score": 1.0,
+    "plan_execution_fidelity": 1.0,
+    "answer_content_score": 1.0,
+    "verdict": "pass",
+    "notes": "answer contains numbers/dates not found in context"
+  },
+  "run_meta": {
+    "model": "llama3.2:1b",
+    "latency_ms": 9254,
+    "tokens_estimate": null,
+    "retriever_backend": "chroma"
+  }
+}

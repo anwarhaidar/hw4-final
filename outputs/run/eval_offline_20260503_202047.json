@@ -1,0 +1,402 @@
+{
+  "summary": {
+    "n_items": 15,
+    "n_completed": 15,
+    "mean_citation_recall": 1.0,
+    "mean_keyword_hit_rate": 0.4333,
+    "mean_groundedness_score": 0.95,
+    "mean_citation_coverage": 0.8667,
+    "mean_citation_validity": 1.0,
+    "mean_tool_use_score": 1.0,
+    "mean_plan_execution_fidelity": 1.0,
+    "mean_answer_content_score": 0.7333,
+    "verdicts": {
+      "pass": 11,
+      "warn": 4,
+      "fail": 0,
+      "unknown": 0
+    },
+    "backends": {
+      "chroma": 15
+    },
+    "mean_latency_ms": 4939
+  },
+  "results": [
+    {
+      "id": "q01",
+      "question": "Can I submit homework late?",
+      "answer_snippet": "You can submit homework late, but there are specific penalties for late submissions. For example, if you submit work 36 ",
+      "expected_citations": [
+        "policy_late_work.md"
+      ],
+      "actual_citations": [
+        "policy_late_work.md",
+        "policy_extensions.md",
+        "policy_academic_integrity.md"
+      ],
+      "citation_recall": 1.0,
+      "keyword_hit_rate": 0.667,
+      "groundedness_score": 0.5,
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "tool_use_score": 1.0,
+      "plan_execution_fidelity": 1.0,
+      "answer_content_score": 1.0,
+      "verdict": "pass",
+      "retriever_backend": "chroma",
+      "latency_ms": 9254,
+      "eval_notes": "answer contains numbers/dates not found in context"
+    },
+    {
+      "id": "q02",
+      "question": "What is the penalty for submitting an assignment 36 hours late?",
+      "answer_snippet": "The penalty for submitting an assignment 36 hours late is a **50% deduction** from the earned score.",
+      "expected_citations": [
+        "policy_late_work.md"
+      ],
+      "actual_citations": [
+        "policy_late_work.md",
+        "policy_extensions.md",
+        "policy_academic_integrity.md"
+      ],
+      "citation_recall": 1.0,
+      "keyword_hit_rate": 0.5,
+      "groundedness_score": 0.75,
+      "citation_coverage": 0.5,
+      "citation_validity": 1.0,
+      "tool_use_score": 1.0,
+      "plan_execution_fidelity": 1.0,
+      "answer_content_score": 1.0,
+      "verdict": "pass",
+      "retriever_backend": "chroma",
+      "latency_ms": 5036,
+      "eval_notes": "answer contains numbers/dates not found in context"
+    },
+    {
+      "id": "q03",
+      "question": "Is there a grace period for deadlines?",
+      "answer_snippet": "There is no explicit mention of a grace period for deadlines in the provided policy documents. However, the late work pe",
+      "expected_citations": [
+        "policy_late_work.md"
+      ],
+      "actual_citations": [
+        "policy_late_work.md",
+        "policy_extensions.md",
+        "policy_academic_integrity.md",
+        "it_canvas_access.md"
+      ],
+      "citation_recall": 1.0,
+      "keyword_hit_rate": 1.0,
+      "groundedness_score": 1.0,
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "tool_use_score": 1.0,
+      "plan_execution_fidelity": 1.0,
+      "answer_content_score": 1.0,
+      "verdict": "pass",
+      "retriever_backend": "chroma",
+      "latency_ms": 4641,
+      "eval_notes": "ok"
+    },
+    {
+      "id": "q04",
+      "question": "How do I request a deadline extension?",
+      "answer_snippet": "To request a deadline extension, follow these steps:\n\n1. Email your instructor at least 24 hours before the original dea",
+      "expected_citations": [
+        "policy_extensions.md"
+      ],
+      "actual_citations": [
+        "policy_extensions.md",
+        "policy_late_work.md",
+        "it_vpn_access.md"
+      ],
+      "citation_recall": 1.0,
+      "keyword_hit_rate": 1.0,
+      "groundedness_score": 1.0,
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "tool_use_score": 1.0,
+      "plan_execution_fidelity": 1.0,
+      "answer_content_score": 1.0,
+      "verdict": "pass",
+      "retriever_backend": "chroma",
+      "latency_ms": 4932,
+      "eval_notes": "ok"
+    },
+    {
+      "id": "q05",
+      "question": "Can I get an extension after the deadline has passed?",
+      "answer_snippet": "You can request a deadline extension after the deadline has passed, but it must be done before the original deadline. Ex",
+      "expected_citations": [
+        "policy_extensions.md"
+      ],
+      "actual_citations": [
+        "policy_extensions.md",
+        "policy_late_work.md"
+      ],
+      "citation_recall": 1.0,
+      "keyword_hit_rate": 0.0,
+      "groundedness_score": 1.0,
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "tool_use_score": 1.0,
+      "plan_execution_fidelity": 1.0,
+      "answer_content_score": 1.0,
+      "verdict": "pass",
+      "retriever_backend": "chroma",
+      "latency_ms": 5193,
+      "eval_notes": "ok"
+    },
+    {
+      "id": "q06",
+      "question": "What qualifies as a reason for an extension?",
+      "answer_snippet": "What qualifies as a reason for an extension?\n\nExtensions must be requested **before** the original deadline.\n\n## Qualify",
+      "expected_citations": [
+        "policy_extensions.md"
+      ],
+      "actual_citations": [
+        "policy_extensions.md",
+        "policy_academic_integrity.md",
+        "policy_late_work.md"
+      ],
+      "citation_recall": 1.0,
+      "keyword_hit_rate": 1.0,
+      "groundedness_score": 1.0,
+      "citation_coverage": 0.5,
+      "citation_validity": 1.0,
+      "tool_use_score": 1.0,
+      "plan_execution_fidelity": 1.0,
+      "answer_content_score": 1.0,
+      "verdict": "pass",
+      "retriever_backend": "chroma",
+      "latency_ms": 4524,
+      "eval_notes": "ok"
+    },
+    {
+      "id": "q07",
+      "question": "Can I use ChatGPT for my homework?",
+      "answer_snippet": "You can use ChatGPT for your homework as long as you are using it for learning purposes and disclosing its use in a brie",
+      "expected_citations": [
+        "policy_academic_integrity.md"
+      ],
+      "actual_citations": [
+        "policy_academic_integrity.md",
+        "policy_late_work.md",
+        "it_canvas_access.md"
+      ],
+      "citation_recall": 1.0,
+      "keyword_hit_rate": 0.667,
+      "groundedness_score": 1.0,
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "tool_use_score": 1.0,
+      "plan_execution_fidelity": 1.0,
+      "answer_content_score": 1.0,
+      "verdict": "pass",
+      "retriever_backend": "chroma",
+      "latency_ms": 6734,
+      "eval_notes": "ok"
+    },
+    {
+      "id": "q08",
+      "question": "What happens if I copy code from the internet?",
+      "answer_snippet": "You are copying code from the internet without attribution or permission is considered a violation of academic integrity",
+      "expected_citations": [
+        "policy_academic_integrity.md"
+      ],
+      "actual_citations": [
+        "policy_academic_integrity.md",
+        "policy_extensions.md",
+        "policy_late_work.md",
+        "it_canvas_access.md"
+      ],
+      "citation_recall": 1.0,
+      "keyword_hit_rate": 0.667,
+      "groundedness_score": 1.0,
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "tool_use_score": 1.0,
+      "plan_execution_fidelity": 1.0,
+      "answer_content_score": 1.0,
+      "verdict": "pass",
+      "retriever_backend": "chroma",
+      "latency_ms": 4444,
+      "eval_notes": "ok"
+    },
+    {
+      "id": "q09",
+      "question": "Can I work with a classmate on homework?",
+      "answer_snippet": "You can work with a classmate on homework as long as you both agree to do so, but it's essential to discuss and understa",
+      "expected_citations": [
+        "policy_academic_integrity.md"
+      ],
+      "actual_citations": [
+        "policy_academic_integrity.md",
+        "policy_late_work.md",
+        "policy_extensions.md"
+      ],
+      "citation_recall": 1.0,
+      "keyword_hit_rate": 0.333,
+      "groundedness_score": 1.0,
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "tool_use_score": 1.0,
+      "plan_execution_fidelity": 1.0,
+      "answer_content_score": 1.0,
+      "verdict": "pass",
+      "retriever_backend": "chroma",
+      "latency_ms": 5270,
+      "eval_notes": "ok"
+    },
+    {
+      "id": "q10",
+      "question": "How do I install the VPN?",
+      "answer_snippet": "Sources: [it_vpn_access.md, it_canvas_access.md]",
+      "expected_citations": [
+        "it_vpn_access.md"
+      ],
+      "actual_citations": [
+        "it_vpn_access.md",
+        "it_canvas_access.md",
+        "policy_late_work.md"
+      ],
+      "citation_recall": 1.0,
+      "keyword_hit_rate": 0.0,
+      "groundedness_score": 1.0,
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "tool_use_score": 1.0,
+      "plan_execution_fidelity": 1.0,
+      "answer_content_score": 0.0,
+      "verdict": "warn",
+      "retriever_backend": "chroma",
+      "latency_ms": 4725,
+      "eval_notes": "answer body has no substantive content (citation-only)"
+    },
+    {
+      "id": "q11",
+      "question": "What should I do if my VPN won't connect?",
+      "answer_snippet": "If your VPN won't connect, try restarting your device or trying a different network. If you're still having issues, cont",
+      "expected_citations": [
+        "it_vpn_access.md"
+      ],
+      "actual_citations": [
+        "it_vpn_access.md",
+        "it_canvas_access.md",
+        "policy_extensions.md"
+      ],
+      "citation_recall": 1.0,
+      "keyword_hit_rate": 0.0,
+      "groundedness_score": 1.0,
+      "citation_coverage": 0.5,
+      "citation_validity": 1.0,
+      "tool_use_score": 1.0,
+      "plan_execution_fidelity": 1.0,
+      "answer_content_score": 1.0,
+      "verdict": "pass",
+      "retriever_backend": "chroma",
+      "latency_ms": 3494,
+      "eval_notes": "ok"
+    },
+    {
+      "id": "q12",
+      "question": "How do I access Canvas?",
+      "answer_snippet": "To access Canvas, follow these steps:\n\n1. Go to the Canvas URL: `https://canvas.jhu.edu`\n2. Log in with your JHED ID and",
+      "expected_citations": [
+        "it_canvas_access.md"
+      ],
+      "actual_citations": [
+        "it_canvas_access.md",
+        "policy_academic_integrity.md",
+        "policy_late_work.md",
+        "it_vpn_access.md"
+      ],
+      "citation_recall": 1.0,
+      "keyword_hit_rate": 0.667,
+      "groundedness_score": 1.0,
+      "citation_coverage": 0.5,
+      "citation_validity": 1.0,
+      "tool_use_score": 1.0,
+      "plan_execution_fidelity": 1.0,
+      "answer_content_score": 1.0,
+      "verdict": "pass",
+      "retriever_backend": "chroma",
+      "latency_ms": 5114,
+      "eval_notes": "ok"
+    },
+    {
+      "id": "q13",
+      "question": "My course is not showing up in Canvas, what should I do?",
+      "answer_snippet": "Sources: [it_canvas_access.md, policy_late_work.md]",
+      "expected_citations": [
+        "it_canvas_access.md"
+      ],
+      "actual_citations": [
+        "it_canvas_access.md",
+        "policy_late_work.md"
+      ],
+      "citation_recall": 1.0,
+      "keyword_hit_rate": 0.0,
+      "groundedness_score": 1.0,
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "tool_use_score": 1.0,
+      "plan_execution_fidelity": 1.0,
+      "answer_content_score": 0.0,
+      "verdict": "warn",
+      "retriever_backend": "chroma",
+      "latency_ms": 3590,
+      "eval_notes": "answer body has no substantive content (citation-only)"
+    },
+    {
+      "id": "q14",
+      "question": "What is the penalty for submitting work more than 7 days late?",
+      "answer_snippet": "Sources: policy_late_work.md, policy_extensions.md",
+      "expected_citations": [
+        "policy_late_work.md"
+      ],
+      "actual_citations": [
+        "policy_late_work.md",
+        "policy_academic_integrity.md",
+        "policy_extensions.md"
+      ],
+      "citation_recall": 1.0,
+      "keyword_hit_rate": 0.0,
+      "groundedness_score": 1.0,
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "tool_use_score": 1.0,
+      "plan_execution_fidelity": 1.0,
+      "answer_content_score": 0.0,
+      "verdict": "warn",
+      "retriever_backend": "chroma",
+      "latency_ms": 3714,
+      "eval_notes": "answer body has no substantive content (citation-only)"
+    },
+    {
+      "id": "q15",
+      "question": "Who should I contact about a VPN problem?",
+      "answer_snippet": "Sources: [it_vpn_access.md, it_canvas_access.md, policy_late_work.md]",
+      "expected_citations": [
+        "it_vpn_access.md"
+      ],
+      "actual_citations": [
+        "it_vpn_access.md",
+        "it_canvas_access.md",
+        "policy_late_work.md"
+      ],
+      "citation_recall": 1.0,
+      "keyword_hit_rate": 0.0,
+      "groundedness_score": 1.0,
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "tool_use_score": 1.0,
+      "plan_execution_fidelity": 1.0,
+      "answer_content_score": 0.0,
+      "verdict": "warn",
+      "retriever_backend": "chroma",
+      "latency_ms": 3424,
+      "eval_notes": "answer body has no substantive content (citation-only)"
+    }
+  ]
+}

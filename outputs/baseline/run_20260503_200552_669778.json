@@ -1,0 +1,40 @@
+{
+  "question": "My course is not showing up in Canvas, what should I do?",
+  "final_answer": "Based on the provided context, it appears that your course is not showing up in Canvas. To resolve this issue, you can try the following steps:\n\n1. Check your JHED account status at https://my.jhu.edu to ensure it's active.\n2. Reset your password at https://my.jhu.edu > Account > Password if you're locked out.\n3. Confirm you are enrolled in the course by checking SIS (https://sis.jhu.edu).\n4. If you're having trouble with a specific assignment, check the deadline and supported file types to ensure they match Canvas requirements.\n\nIf you're still experiencing issues, try clearing your browser cache and cookies if Canvas behaves strangely.\n\nSources: [it_canvas_access.md]",
+  "citations": [
+    "it_canvas_access.md",
+    "policy_extensions.md",
+    "policy_academic_integrity.md"
+  ],
+  "reasoning_trace": {
+    "plan": [
+      "check Canvas URL",
+      "reset password",
+      "confirm enrollment"
+    ],
+    "assumptions": [
+      "The retrieved context contains the necessary information"
+    ],
+    "tool_calls": [
+      {
+        "tool": "local_retriever",
+        "args": {
+          "query": "My course is not showing up in Canvas, what should I do?"
+        },
+        "result_summary": "retrieved 3 doc(s): ['it_canvas_access.md', 'policy_extensions.md', 'policy_academic_integrity.md']"
+      }
+    ],
+    "decision": "Verify course status in Canvas"
+  },
+  "eval_report": {
+    "groundedness_score": 1.0,
+    "citation_coverage": 1.0,
+    "tool_use_score": 1.0,
+    "notes": "ok"
+  },
+  "run_meta": {
+    "model": "llama3.2:1b",
+    "latency_ms": 2319,
+    "tokens_estimate": null
+  }
+}

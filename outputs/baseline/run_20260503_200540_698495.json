@@ -1,0 +1,39 @@
+{
+  "question": "What happens if I copy code from the internet?",
+  "final_answer": "What constitutes copying code from the internet?",
+  "citations": [
+    "policy_academic_integrity.md",
+    "it_canvas_access.md",
+    "policy_late_work.md"
+  ],
+  "reasoning_trace": {
+    "plan": [
+      "copying code from the internet",
+      "submitting someone else's work as your own"
+    ],
+    "assumptions": [
+      "what happens if I copy code from the internet"
+    ],
+    "tool_calls": [
+      {
+        "tool": "local_retriever",
+        "args": {
+          "query": "What happens if I copy code from the internet?"
+        },
+        "result_summary": "retrieved 3 doc(s): ['policy_academic_integrity.md', 'it_canvas_access.md', 'policy_late_work.md']"
+      }
+    ],
+    "decision": "Plagiarism in written reports is not permitted, even if it's unintentional."
+  },
+  "eval_report": {
+    "groundedness_score": 1.0,
+    "citation_coverage": 0.5,
+    "tool_use_score": 1.0,
+    "notes": "ok"
+  },
+  "run_meta": {
+    "model": "llama3.2:1b",
+    "latency_ms": 2023,
+    "tokens_estimate": null
+  }
+}

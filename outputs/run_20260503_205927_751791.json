@@ -1,0 +1,111 @@
+{
+  "question": "How do I request a deadline extension?",
+  "final_answer": "To request a deadline extension, follow these steps:\n\n1. Email your instructor at least 24 hours before the original deadline to request an extension.\n2. Use the subject line `[EXTENSION REQUEST] <Course> <Assignment Name>` and briefly describe the reason for the request along with any supporting documentation if available.\n3. State the proposed new deadline.\n\nExtensions are typically granted for 48-72 hours beyond the original deadline, but exceptions require prior approval (see `policy_extensions.md`).",
+  "citations": [
+    "policy_extensions.md",
+    "policy_late_work.md",
+    "it_vpn_access.md"
+  ],
+  "reasoning_trace": {
+    "plan": [
+      "find a concise cited answer",
+      "compose a concise cited answer",
+      "state the approved new deadline"
+    ],
+    "assumptions": [
+      "request deadline extension",
+      "deadline"
+    ],
+    "tool_calls": [
+      {
+        "tool": "retrieve[chroma]",
+        "args": {
+          "query": "How do I request a deadline extension?"
+        },
+        "result_summary": "retrieved 3 doc(s): ['policy_extensions.md', 'policy_late_work.md', 'it_vpn_access.md']"
+      },
+      {
+        "tool": "planner_llm",
+        "args": {
+          "question": "How do I request a deadline extension?",
+          "min_steps": 3,
+          "max_steps": 6
+        },
+        "result_summary": "produced 3 step(s); needs_clarification=False"
+      },
+      {
+        "tool": "step_retrieve",
+        "args": {
+          "step_index": 1,
+          "sub_query": "deadline extension request"
+        },
+        "result_summary": "retrieved 2 doc(s): ['policy_extensions.md', 'policy_late_work.md']"
+      },
+      {
+        "tool": "step_retrieve",
+        "args": {
+          "step_index": 2,
+          "sub_query": "deadline extension policy"
+        },
+        "result_summary": "retrieved 2 doc(s): ['policy_extensions.md', 'policy_late_work.md']"
+      },
+      {
+        "tool": "step_retrieve",
+        "args": {
+          "step_index": 3,
+          "sub_query": "deadline extension approval"
+        },
+        "result_summary": "retrieved 2 doc(s): ['policy_extensions.md', 'policy_late_work.md']"
+      }
+    ],
+    "decision": "State that extensions are typically granted for 48-72 hours beyond the original deadline and provide retroactive extensions (requested after the deadline has passed) are not granted except in extraordinary circumstances such as hospitalization.",
+    "execution_trace": [
+      {
+        "step_index": 1,
+        "goal": "find a concise cited answer",
+        "sub_query": "deadline extension request",
+        "retrieved_ids": [
+          "policy_extensions.md",
+          "policy_late_work.md"
+        ],
+        "observation": "The snippets provide information on a deadline extension policy, including requirements and penalties for requesting extensions."
+      },
+      {
+        "step_index": 2,
+        "goal": "compose a concise cited answer",
+        "sub_query": "deadline extension policy",
+        "retrieved_ids": [
+          "policy_extensions.md",
+          "policy_late_work.md"
+        ],
+        "observation": "The snippets discuss a deadline extension policy, including requirements and penalties for requesting extensions."
+      },
+      {
+        "step_index": 3,
+        "goal": "state the approved new deadline",
+        "sub_query": "deadline extension approval",
+        "retrieved_ids": [
+          "policy_extensions.md",
+          "policy_late_work.md"
+        ],
+        "observation": "The snippets discuss the extension policy and its requirements, including requesting an extension before the deadline and providing documentation for qualifying circumstances."
+      }
+    ]
+  },
+  "eval_report": {
+    "groundedness_score": 1.0,
+    "citation_coverage": 1.0,
+    "citation_validity": 1.0,
+    "tool_use_score": 1.0,
+    "plan_execution_fidelity": 1.0,
+    "answer_content_score": 1.0,
+    "verdict": "pass",
+    "notes": "ok"
+  },
+  "run_meta": {
+    "model": "llama3.2:1b",
+    "latency_ms": 4926,
+    "tokens_estimate": null,
+    "retriever_backend": "chroma"
+  }
+}

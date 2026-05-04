@@ -1,0 +1,42 @@
+{
+  "question": "What qualifies as a reason for an extension?",
+  "final_answer": "Based on the provided context, a reason for an extension would typically be one that is documented and approved by the instructor before the deadline. This could include:\n\n* Medical emergency\n* Family emergency\n* Documented technical failure on the university side (e.g., Canvas outage)\n* Accessibility accommodations through JHU Student Disability Services\n\nSources: [policy_extensions.md, policy_academic_integrity.md]",
+  "citations": [
+    "policy_extensions.md",
+    "policy_academic_integrity.md",
+    "it_canvas_access.md",
+    "policy_extensions.md, policy_academic_integrity.md"
+  ],
+  "reasoning_trace": {
+    "plan": [
+      "request extension",
+      "document reason"
+    ],
+    "assumptions": [
+      "medical emergency",
+      "family emergency",
+      "technical failure"
+    ],
+    "tool_calls": [
+      {
+        "tool": "local_retriever",
+        "args": {
+          "query": "What qualifies as a reason for an extension?"
+        },
+        "result_summary": "retrieved 3 doc(s): ['policy_extensions.md', 'policy_academic_integrity.md', 'it_canvas_access.md']"
+      }
+    ],
+    "decision": "Request an extension by providing documentation and a proposed new deadline."
+  },
+  "eval_report": {
+    "groundedness_score": 1.0,
+    "citation_coverage": 1.0,
+    "tool_use_score": 1.0,
+    "notes": "some citations do not match KB files"
+  },
+  "run_meta": {
+    "model": "llama3.2:1b",
+    "latency_ms": 2266,
+    "tokens_estimate": null
+  }
+}

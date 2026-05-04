@@ -1,0 +1,38 @@
+{
+  "question": "Can I use ChatGPT for my homework?",
+  "final_answer": "You can use ChatGPT for your homework, but it's essential to understand its limitations and guidelines. According to the context, using AI tools like ChatGPT is permitted for learning purposes, as long as you disclose their use in a brief note at the end of your submission. However, plagiarism in written reports is not allowed. Therefore, it's best to use ChatGPT for tasks that require analysis or explanation, but not for generating entire reports or assignments.",
+  "citations": [
+    "it_canvas_access.md",
+    "policy_academic_integrity.md",
+    "it_vpn_access.md"
+  ],
+  "reasoning_trace": {
+    "plan": [
+      "Can I use ChatGPT for my homework?"
+    ],
+    "assumptions": [
+      "The retrieved context contains the necessary information"
+    ],
+    "tool_calls": [
+      {
+        "tool": "local_retriever",
+        "args": {
+          "query": "Can I use ChatGPT for my homework?"
+        },
+        "result_summary": "retrieved 3 doc(s): ['it_canvas_access.md', 'policy_academic_integrity.md', 'it_vpn_access.md']"
+      }
+    ],
+    "decision": "You can use ChatGPT for your homework, but be sure to disclose its use in a brief note at the end of your submission."
+  },
+  "eval_report": {
+    "groundedness_score": 1.0,
+    "citation_coverage": 0.5,
+    "tool_use_score": 1.0,
+    "notes": "ok"
+  },
+  "run_meta": {
+    "model": "llama3.2:1b",
+    "latency_ms": 2599,
+    "tokens_estimate": null
+  }
+}

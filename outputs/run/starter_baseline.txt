@@ -1,0 +1,27 @@
+Baseline numbers — `hw4-starter-agent` (no extensions), captured by running:
+
+  cd hw4-starter-agent
+  python scripts/eval_offline.py
+
+against the same 15-item golden_qa.jsonl on the same machine
+(MODEL_NAME=llama3.2:1b, temperature=0).
+
+       Offline Eval Summary
+┏━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━┓
+┃ Metric             ┃ Mean Score ┃
+┡━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━┩
+│ citation_recall    │      0.933 │
+│ keyword_hit_rate   │      0.489 │
+│ groundedness_score │      0.933 │
+│ citation_coverage  │      0.800 │
+│ tool_use_score     │      1.000 │
+└────────────────────┴────────────┘
+
+Items: 15 | Completed: 15
+
+These are the three baseline metrics computed by the starter's
+eval_offline.py (citation_validity and plan_execution_fidelity were
+not yet implemented; the starter has TODO stubs in those code paths).
+
+Compare to outputs/eval_offline_final.json — see REPORT.md §4 for
+full before/after analysis.

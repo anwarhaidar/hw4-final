@@ -1,0 +1,41 @@
+{
+  "question": "How do I request a deadline extension?",
+  "final_answer": "To request a deadline extension, follow these steps:\n\n1. Email your instructor at least 24 hours before the original deadline to request an extension.\n2. Use the subject line \"[EXTENSION REQUEST] <Course> <Assignment Name>\" and attach documentation if available.\n3. Briefly describe the reason for the request and state the proposed new deadline.\n\nExtensions are typically granted for 48-72 hours beyond the original deadline, but exceptions may be made in extraordinary circumstances such as medical emergencies or family emergencies. Retroactive extensions (requested after the deadline has passed) are not granted except in exceptional cases.",
+  "citations": [
+    "policy_extensions.md",
+    "it_canvas_access.md",
+    "it_vpn_access.md"
+  ],
+  "reasoning_trace": {
+    "plan": [
+      "request a deadline extension",
+      "email instructor before deadline",
+      "use subject line and attach documentation",
+      "state proposed new deadline"
+    ],
+    "assumptions": [
+      "The retrieved context contains the necessary information"
+    ],
+    "tool_calls": [
+      {
+        "tool": "local_retriever",
+        "args": {
+          "query": "How do I request a deadline extension?"
+        },
+        "result_summary": "retrieved 3 doc(s): ['policy_extensions.md', 'it_canvas_access.md', 'it_vpn_access.md']"
+      }
+    ],
+    "decision": "Request a deadline extension by emailing the instructor at least 24 hours prior to the original deadline."
+  },
+  "eval_report": {
+    "groundedness_score": 1.0,
+    "citation_coverage": 0.5,
+    "tool_use_score": 1.0,
+    "notes": "ok"
+  },
+  "run_meta": {
+    "model": "llama3.2:1b",
+    "latency_ms": 2752,
+    "tokens_estimate": null
+  }
+}

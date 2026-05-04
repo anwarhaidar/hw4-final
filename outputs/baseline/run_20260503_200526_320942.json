@@ -1,0 +1,39 @@
+{
+  "question": "What is the penalty for submitting an assignment 36 hours late?",
+  "final_answer": "What is the specific penalty for submitting an assignment 36 hours late?",
+  "citations": [
+    "policy_academic_integrity.md",
+    "it_canvas_access.md",
+    "policy_extensions.md"
+  ],
+  "reasoning_trace": {
+    "plan": [
+      "Submit assignment 36 hours late",
+      "Penalty for submitting an assignment 36 hours late"
+    ],
+    "assumptions": [
+      "What constitutes a penalty for submitting an assignment 36 hours late"
+    ],
+    "tool_calls": [
+      {
+        "tool": "local_retriever",
+        "args": {
+          "query": "What is the penalty for submitting an assignment 36 hours late?"
+        },
+        "result_summary": "retrieved 3 doc(s): ['policy_academic_integrity.md', 'it_canvas_access.md', 'policy_extensions.md']"
+      }
+    ],
+    "decision": "The penalty for submitting an assignment 36 hours late is zero on the assignment."
+  },
+  "eval_report": {
+    "groundedness_score": 0.0,
+    "citation_coverage": 0.5,
+    "tool_use_score": 1.0,
+    "notes": "answer contains numbers/dates not found in context"
+  },
+  "run_meta": {
+    "model": "llama3.2:1b",
+    "latency_ms": 2144,
+    "tokens_estimate": null
+  }
+}
